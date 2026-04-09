@@ -1,0 +1,151 @@
+.WhatGive {
+  width: 100%;
+  // padding: 0 170px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 180px;
+}
+
+.WhatGive__content {
+  width: 100%;
+  max-width: 1280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 60px; 
+}
+
+.WhatGive__content-header {
+  width: 100%;
+}
+
+.WhatGive__content-header-text {
+  color: #ffffff;
+  font-family: "VK-Sans-Exp-Demibold.ttf";
+  font-size: 42px;
+  line-height: 56px;
+  letter-spacing: 0;
+  text-align: center;
+}
+
+.WhatGive__content-content {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.WhatGive__content-content-block {
+  flex: 1 1 0;
+  min-height: 313px;
+  padding: 32px;
+  border: 1px solid #e1e3e621;
+  background-color: #0b0b0b;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.whatGive-block-text {
+  color: #ffffff;
+  font-size: 21px;
+  line-height: 110%;
+  letter-spacing: 0;
+  text-align: left;
+  font-family: "VK-Sans-Medium.ttf";
+}
+
+.whatGive-block-img {
+  width: 160px;
+  height: 160px;
+
+}
+
+.thirdImg {
+  width: 190px;
+  height: 120px;
+
+}
+
+@media (max-width: 1200px) {
+  .WhatGive {
+    // padding: 0 40px;
+    margin-top: 120px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .WhatGive__content-header-text {
+    font-size: 34px;
+    line-height: 115%;
+  }
+  .whatGive-block-text {
+    font-size: 18px;
+  }
+  .WhatGive__content-content-block {
+    padding-top: 32px;
+    padding-left: 12px;
+    padding-right: 12px;
+    text-wrap: wrap;
+  }
+}
+
+@media (max-width: 900px) {
+  .WhatGive {
+    // padding: 0 20px;
+  }
+  .WhatGive__content-content {
+    gap: 10px;
+  }
+  .whatGive-block-img {
+    width: 130px;
+    height: 130px;
+  }
+
+  .thirdImg {
+    width: 160px;
+    height: 90px;
+  }
+  .whatGive-block-text {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 768px) {
+  .whatGive-block-text {
+    font-size: 17px;
+    line-height: 135%;
+  }
+  .WhatGive__content-header-text {
+    font-size: 22px;
+    line-height: 140%;
+  }
+  .WhatGive__content {
+    gap: 36px;
+  }
+  .WhatGive__content-content-block {
+    padding: 30px 28px;
+  }
+  .WhatGive__content-content {
+    flex-direction: column;
+    max-width: 430px;
+  }
+
+  .whatGive-block-img {
+  width: 160px;
+  height: 160px;
+
+}
+
+.thirdImg {
+  width: 190px;
+  height: 120px;
+
+}
+}

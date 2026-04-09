@@ -1,0 +1,263 @@
+.Checklist {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 180px;
+}
+
+.Checklist__content {
+  width: 100%;
+  max-width: 1280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.Checklist__content-header {
+  width: 100%;
+  padding-top: 100px;
+  padding-bottom: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} 
+
+.Checklist__content-header-text {
+  color: #ffffff;
+  text-align: center;
+  font-size: 42px;
+  line-height: 115%;
+  letter-spacing: -0.01em;
+  font-family: "VK-Sans-Exp-Bold.ttf";
+  font-weight: 700;
+  position: relative;
+}
+
+.Checklist__title-word {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.Checklist__title-underline {
+  position: absolute;
+  bottom: -2px;
+  width: 100%;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+}
+
+.Checklist__content-content {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  min-height: 408px;
+  background: #0b0b0b;
+  border: 1px solid #e1e3e621;
+  border-radius: 50px;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.Checklist__content-content::before {
+  content: "";
+  position: absolute;
+  right: -150px;
+  bottom: -180px;
+  width: 365px;
+  height: 365px;
+  border-radius: 50%;
+  background: rgba(0, 64, 255, 0.7);
+  filter: blur(210px);
+  pointer-events: none;
+}
+
+.Checklist__content-content::after {
+  content: "";
+  position: absolute;
+  top: -190px;
+  right: 400px;
+  width: 365px;
+  height: 365px;
+  border-radius: 50%;
+  background: rgba(0, 64, 255, 0.7);
+  filter: blur(210px);
+  pointer-events: none;
+}
+
+.Checklist__list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  position: relative;
+  z-index: 2;
+}
+
+.Checklist__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.Checklist__bullet {
+  width: 8px;
+  height: 8px;
+  min-width: 8px;
+  margin-top: 12px;
+  border-radius: 50%;
+  background: #0094ff;
+  flex-shrink: 0;
+}
+
+.Checklist__text {
+  color: #ffffff;
+  font-size: 22px;
+  line-height: 28px;
+  letter-spacing: 0;
+  max-width: 662px;
+  font-family: "VK-Sans-Regular.ttf";
+}
+
+.check-img {
+  width: 100%;
+  max-width: 360px;
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+  .Checklist {
+    // margin-top: 120px;
+  }
+
+  .Checklist__content-header {
+    padding-top: 60px;
+    padding-bottom: 40px;
+  }
+
+  .Checklist__content-header-text {
+    font-size: 34px;
+    line-height: 115%;
+  }
+
+  .Checklist__content-content {
+    padding: 32px;
+    border-radius: 36px;
+    gap: 24px;
+    min-height: auto;
+  }
+
+  .Checklist__list {
+    gap: 22px;
+  }
+
+  .Checklist__item {
+    gap: 16px;
+  }
+
+  .Checklist__bullet {
+    width: 7px;
+    height: 7px;
+    min-width: 7px;
+    margin-top: 9px;
+  }
+
+  .Checklist__text {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .check-img {
+    max-width: 260px;
+  }
+}
+
+@media (max-width: 768px) {
+  .Checklist {
+    margin-top: 80px;
+  }
+
+  .Checklist__content {
+    max-width: 430px;
+    align-items: stretch;
+  }
+
+  .Checklist__content-header {
+    padding-top: 0;
+    padding-bottom: 24px;
+  }
+
+  .Checklist__content-header-text {
+    font-size: 22px;
+    line-height: 140%;
+    text-align: center;
+  }
+
+  .Checklist__content-content {
+    min-height: auto;
+    padding: 35px 20px 20px;
+    border-radius: 28px;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 30px;
+    flex-direction: column;
+  }
+
+  .Checklist__content-content::before {
+    width: 264px;
+    height: 264px;
+    left: 0;
+    top: 0;
+    transform: translate(-50%, -50%) rotate(-90deg);
+    filter: blur(120px);
+  }
+
+  .Checklist__content-content::after {
+    width: 344px;
+    height: 492px;
+    bottom: 0;
+    right: -50%;
+    filter: blur(110px);
+    transform: rotate(-90deg) translate(-130%, 0);
+  }
+
+  .Checklist__list {
+    gap: 20px;
+  }
+
+  .Checklist__item {
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .Checklist__bullet {
+    width: 6px;
+    height: 6px;
+    min-width: 6px;
+    margin-top: 6px;
+  }
+
+  .Checklist__text {
+    max-width: none;
+    font-size: 13px;
+    line-height: 135%;
+  }
+
+  .check-img {
+    order: -1;
+    max-width: 250px;
+    max-height: 210px;
+    align-self: center;
+  }
+}
+
+@media (max-width: 500px) {
+}

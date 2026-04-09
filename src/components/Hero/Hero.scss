@@ -1,0 +1,129 @@
+.Hero {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 112px;
+}
+
+.Hero__content {
+  width: 100%;
+  max-width: 1280px;
+  min-height: clamp(420px, calc(100svh - 240px), 760px);
+  padding: 30px 20px 0;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: radial-gradient(120% 120% at 50% 95%, #0040ff 0%, #000000 85%);
+  overflow: hidden;
+}
+
+.Hero__content-top {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.Hero__imageWrap {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  margin-top: 35px;
+}
+
+.heroImg {
+  display: block;
+  height: 100%;
+  width: auto;
+  max-width: min(90%, 720px);
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.Hero__content-header {
+  font-family: "VK-Sans-Exp-Demibold.ttf";
+  font-size: clamp(22px, 3.5vw, 48px);
+  line-height: 110%;
+  letter-spacing: 0;
+  color: #ffffff;
+  margin-top: 0;
+  width: 100%;
+  max-width: 1006px;
+  text-align: center;
+}
+
+.Hero__content-subtext {
+  margin-top: 20px;
+  font-size: clamp(14px, 1.6vw, 20px);
+  line-height: 130%;
+  color: #ffffffe5;
+  font-family: "VK-Sans-Regular.ttf";
+  text-align: center;
+}
+
+.Hero-btnBlock {
+  width: 100%;
+  max-width: 1280px;
+  margin-top: 20px;
+}
+
+@media (max-width: 1200px) {
+  .Hero {
+    margin-top: 120px;
+  }
+
+  .Hero__content {
+    min-height: clamp(400px, calc(100svh - 240px), 650px);
+  }
+
+  .heroImg {
+    max-width: min(92%, 620px);
+  }
+}
+
+@media (max-width: 768px) {
+  .Hero {
+    margin-top: 90px;
+  }
+
+  .Hero__content {
+    min-height: clamp(400px, calc(100svh - 220px), 650px);
+    max-width: 430px;
+    padding: 24px 16px 0;
+  }
+
+  .Hero__content-header {
+    max-width: 320px;
+  }
+
+  .Hero__content-subtext {
+    margin-top: 10px;
+    max-width: 290px;
+    line-height: 120%;
+  }
+
+  .heroImg {
+    max-width: min(95%, 360px);
+  }
+
+  .Hero-btnBlock {
+    max-width: 430px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Hero__content {
+    min-height: 470px;
+    padding: 22px 14px 0;
+  }
+
+  .heroImg {
+    max-width: min(96%, 370px);
+  }
+}
